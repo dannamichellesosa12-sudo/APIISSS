@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DogAPI</title>
+    <link rel="stylesheet" href="styles08.css">
+</head>
+<body>
+    <div class="contenedor">
+        <a href="menu.html" class="btn-menu">Volver al Menú</a>
+        <h1>Galería de Perros (DogAPI)</h1>
+        <div class="controles">
+            <select id="select-raza">
+                <option value="">Todas las razas (Aleatorios)</option>
+            </select>
+            <select id="select-cantidad">
+                <option value="6">6 fotos</option>
+                <option value="9" selected>9 fotos</option>
+                <option value="12">12 fotos</option>
+            </select>
+            <button id="btn-cargar">Cargar Perros</button>
+        </div>
+        <p id="estado-carga" class="mensaje"></p>
+        <div id="grid-perros" class="grid"></div>
+    </div>
+    <script src="app08.js"></script>
+</body>
+</html>

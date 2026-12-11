@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pronóstico del Clima</title>
+    <link rel="stylesheet" href="styles02.css">
+</head>
+<body>
+    <div class="contenedor">
+        <header class="buscador-seccion">
+            <center>
+                <a href="menu.html"><em>VOLVER MENU</em></a>
+            </center>
+            <br>
+            <div class="buscador">
+                <input type="text" id="input-ciudad" placeholder="Escribe una ciudad (ej. Madrid, Tokio)...">
+                <button id="btn-buscar">Buscar</button>
+                <button id="btn-ubicacion">Mi Ubicación</button>
+            </div>
+
+            <div class="leyenda-clima">
+                <h2>Guía de Clima</h2>
+                <div class="items-leyenda">
+                    <div class="item-leyenda">
+                        <img src="https://openweathermap.org/img/wn/03n@2x.png" alt="Nubes dispersas">
+                        <span>Nubes</span>
+                    </div>
+                    <div class="separador-punto"></div>
+                    <div class="item-leyenda">
+                        <img src="https://openweathermap.org/img/wn/01d@2x.png" alt="Sol">
+                        <span>Despejado</span>
+                    </div>
+                    <div class="separador-punto"></div>
+                    <div class="item-leyenda">
+                        <img src="https://openweathermap.org/img/wn/02d@2x.png" alt="Parcialmente nublado">
+                        <span>Parcial</span>
+                    </div>
+                    <div class="separador-punto"></div>
+                    <div class="item-leyenda">
+                        <img src="https://openweathermap.org/img/wn/04d@2x.png" alt="Nublado">
+                        <span>Nublado</span>
+                    </div>
+                    <div class="separador-punto"></div>
+                    <div class="item-leyenda">
+                        <img src="https://openweathermap.org/img/wn/10d@2x.png" alt="Lluvia">
+                        <span>Lluvia</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main id="panel-clima" class="oculto">
+            <section class="clima-actual">
+                <div class="ubicacion-info">
+                    <h1 id="nombre-lugar">--</h1>
+                    <p id="descripcion-clima">--</p>
+                </div>
+                <div class="temperatura-principal">
+                    <img id="icono-clima" src="" alt="Icono del clima">
+                    <span id="temp-actual">--°C</span>
+                </div>
+                <div class="detalles-extra">
+                    <div class="dato">
+                        <span>Humedad</span>
+                        <strong id="humedad">--%</strong>
+                    </div>
+                    <div class="dato">
+                        <span>Viento</span>
+                        <strong id="viento">-- km/h</strong>
+                    </div>
+                    <div class="dato">
+                        <span>Presión</span>
+                        <strong id="presion">-- hPa</strong>
+                    </div>
+                </div>
+            </section>
+
+            <section class="pronostico-horas">
+                <h2>Pronóstico por Hora</h2>
+                <div id="contenedor-horas" class="lista-horizontal"></div>
+            </section>
+
+            <section class="pronostico-semana">
+                <h2>Pronóstico de la Semana</h2>
+                <div id="contenedor-semana" class="lista-vertical"></div>
+            </section>
+        </main>
+
+        <p id="mensaje-estado" class="mensaje"></p>
+    </div>
+
+    <script src="app02.js"></script>
+</body>
+</html>

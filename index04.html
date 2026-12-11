@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty API</title>
+    <link rel="stylesheet" href="styles04.css">
+</head>
+<body>
+    <div class="contenedor">
+        <a href="menu.html" class="btn-menu">Volver al Menú</a>
+        <h1>Personajes de Rick and Morty</h1>
+        <div class="controles">
+            <input type="text" id="input-buscar" placeholder="Buscar personaje por nombre...">
+            <select id="select-estado">
+                <option value="">Todos los estados</option>
+                <option value="alive">Alive (Vivo)</option>
+                <option value="dead">Dead (Muerto)</option>
+                <option value="unknown">Unknown (Desconocido)</option>
+            </select>
+            <button id="btn-filtrar">Buscar</button>
+        </div>
+        <p id="estado-carga" class="mensaje"></p>
+        <div id="grid-personajes" class="grid"></div>
+        <div class="paginacion">
+            <button id="btn-prev">Anterior</button>
+            <span id="info-pagina">Página 1</span>
+            <button id="btn-next">Siguiente</button>
+        </div>
+    </div>
+    <script src="app04.js"></script>
+</body>
+</html>

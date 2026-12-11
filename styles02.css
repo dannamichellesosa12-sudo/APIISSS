@@ -1,0 +1,288 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Quicksand', 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    color: #2c3e50;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    transition: background 0.5s ease;
+}
+
+body.clima-noche {
+    background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+    color: #ffffff;
+}
+
+body.clima-soleado {
+    background: linear-gradient(135deg, #2980b9 0%, #6dd5fa 100%);
+    color: #ffffff;
+}
+
+body.clima-nublado {
+    background: linear-gradient(135deg, #4ca1af 0%, #c4e0e5 100%);
+    color: #1e3c72;
+}
+
+body.clima-lluvia {
+    background: linear-gradient(135deg, #3a6073 0%, #16222a 100%);
+    color: #ffffff;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 750px;
+}
+
+.buscador-seccion {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 24px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+}
+
+.buscador {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.buscador input {
+    flex: 1;
+    padding: 14px 18px;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.9);
+    color: #1e3c72;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.buscador button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 20px;
+    background-color: #1e3c72;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.buscador button:hover {
+    transform: translateY(-2px);
+    background-color: #152a4f;
+}
+
+#btn-ubicacion {
+    background-color: #3498db;
+}
+
+#btn-ubicacion:hover {
+    background-color: #2980b9;
+}
+
+.leyenda-clima {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 12px;
+    text-align: center;
+}
+
+.leyenda-clima h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.items-leyenda {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.item-leyenda {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 13px;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 10px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.item-leyenda img {
+    width: 28px;
+    height: 28px;
+}
+
+.separador-punto {
+    width: 5px;
+    height: 5px;
+    background-color: #000000;
+    border-radius: 50%;
+}
+
+.oculto {
+    display: none;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 24px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+}
+
+.clima-actual {
+    text-align: center;
+}
+
+.ubicacion-info h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.ubicacion-info p {
+    text-transform: capitalize;
+    font-size: 18px;
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+.temperatura-principal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.temperatura-principal img {
+    width: 100px;
+    height: 100px;
+}
+
+.temperatura-principal span {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.detalles-extra {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 18px;
+    margin-top: 18px;
+}
+
+.dato {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.dato span {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.dato strong {
+    font-size: 18px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 8px;
+    font-weight: 600;
+}
+
+.lista-horizontal {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.lista-horizontal::-webkit-scrollbar {
+    height: 6px;
+}
+
+.lista-horizontal::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 10px;
+}
+
+.tarjeta-hora {
+    background: rgba(255, 255, 255, 0.2);
+    min-width: 100px;
+    padding: 14px;
+    border-radius: 18px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.tarjeta-hora img {
+    width: 50px;
+    height: 50px;
+}
+
+.lista-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.fila-dia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 12px 18px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.fila-dia-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fila-dia img {
+    width: 45px;
+    height: 45px;
+}
+
+.mensaje {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 30px;
+    font-weight: 500;
+}

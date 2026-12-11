@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #140708 0%, #2a0c10 55%, #111827 100%);
+    color: #f8fafc;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.btn-menu {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 16px;
+    border-radius: 12px;
+    background: rgba(248, 113, 113, 0.15);
+    color: #f87171;
+    text-decoration: none;
+    font-weight: 600;
+    border: 1px solid rgba(248, 113, 113, 0.35);
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #ef4444;
+}
+
+.controles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.controles input {
+    flex: 1;
+    min-width: 180px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    background: #1f0d10;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+}
+
+.controles button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#btn-todos {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid rgba(239, 68, 68, 0.25);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-cuerpo {
+    padding: 15px;
+}
+
+.tarjeta-cuerpo h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.tarjeta-cuerpo p {
+    font-size: 13px;
+    color: #cbd5e1;
+    line-height: 1.4;
+}
+
+.mensaje {
+    text-align: center;
+    font-size: 17px;
+    margin: 20px 0;
+    color: #f87171;
+}

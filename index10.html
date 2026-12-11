@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokeAPI</title>
+    <link rel="stylesheet" href="styles10.css">
+</head>
+<body>
+    <div class="contenedor">
+        <a href="menu.html" class="btn-menu">Volver al Menú</a>
+        <h1>Pokédex (PokeAPI)</h1>
+        <div class="controles">
+            <input type="text" id="input-buscar" placeholder="Buscar Pokémon por nombre o número (ej. pikachu, 25)...">
+            <button id="btn-buscar">Buscar</button>
+            <button id="btn-todos">Ver Lista</button>
+        </div>
+        <p id="estado-carga" class="mensaje"></p>
+        <div id="grid-pokemones" class="grid"></div>
+        <div id="paginacion" class="paginacion">
+            <button id="btn-prev">Anterior</button>
+            <span id="info-pagina">Página 1</span>
+            <button id="btn-next">Siguiente</button>
+        </div>
+    </div>
+    <script src="app10.js"></script>
+</body>
+</html>

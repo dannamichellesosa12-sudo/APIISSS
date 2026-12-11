@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Bot</title>
+    <link rel="stylesheet" href="styles03.css">
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <h1>InstaBot</h1>
+        <p>Asistente para Instagram</p>
+
+        <a href="menu.html" class="btn-menu">Volver al Menú</a>
+        
+        <section class="panel">
+            <h2>Conectar con Instagram</h2>
+
+            <button type="button" id="ejecutar">Abrir Instagram</button>
+
+            <div id="estado">Esperando conexión...</div>
+        </section>
+
+        <section class="panel">
+            <h2>Buscar perfil</h2>
+
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Escribe el nombre de usuario"
+            >
+
+            <button type="button" id="buscar">Buscar perfil</button>
+
+            <div id="estado-busqueda">Esperando usuario...</div>
+        </section>
+
+        <section class="panel">
+            <h2>Nueva publicación</h2>
+
+            <label for="archivo-publicacion">
+                Selecciona una foto o video
+            </label>
+
+            <br><br>
+
+            <input
+                type="file"
+                id="archivo-publicacion"
+                accept="image/*,video/*"
+            >
+
+            <label for="descripcion">Descripción</label>
+
+            <textarea
+                id="descripcion"
+                placeholder="Ingresa tu descripción"
+            ></textarea>
+
+            <br><br>
+
+            <button type="button" id="preparar-publicacion">
+                Preparar publicación
+            </button>
+
+            <br><br>
+
+            <div id="estado-publicacion">
+                Esperando publicación...
+            </div>
+
+            <div id="confirmacion-publicacion" hidden>
+                <br>
+                <h3>¿Confirmas esta publicación?</h3>
+                <br>
+                <p id="resumen-publicacion"></p>
+
+                <br><br>
+
+                <button type="button" id="confirmar-publicacion">
+                    Sí, publicar
+                </button>
+
+                <br><br>
+
+                <button type="button" id="cancelar-publicacion">
+                    Cancelar
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="app03.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel API</title>
+    <link rel="stylesheet" href="styles09.css">
+</head>
+<body>
+    <div class="contenedor">
+        <a href="menu.html" class="btn-menu">Volver al Menú</a>
+        <h1>Personajes de Marvel</h1>
+        <div class="controles">
+            <input type="text" id="input-buscar" placeholder="Buscar personaje (ej. Spider-Man, Iron Man)...">
+            <input type="text" id="input-public-key" placeholder="Public Key de Marvel (opcional)">
+            <input type="text" id="input-hash" placeholder="Hash MD5 (opcional)">
+            <button id="btn-buscar">Buscar</button>
+            <button id="btn-todos">Todos</button>
+        </div>
+        <p id="estado-carga" class="mensaje"></p>
+        <div id="grid-personajes" class="grid"></div>
+    </div>
+    <script src="app09.js"></script>
+</body>
+</html>
